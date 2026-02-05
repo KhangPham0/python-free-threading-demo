@@ -19,13 +19,17 @@ Python 3.14 with free-threading enabled. Download from [python.org](https://www.
 ```bash
 # Using uv
 uv venv --python cpython-3.14.0+freethreaded .venv
+source .venv/bin/activate
 
 # Using pyenv
 pyenv install 3.14.0t
 pyenv virtualenv 3.14.0t free-threading-demo
-```
+pyenv activate free-threading-demo
 
-Activate your virtual environment, then run the demo.
+# Using conda
+conda create -n free-threading-demo python=3.14 python-freethreading
+conda activate free-threading-demo
+```
 
 ## Run
 
